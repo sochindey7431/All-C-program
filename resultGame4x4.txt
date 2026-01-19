@@ -1,0 +1,9 @@
+=== Previous Result ===
+Player 1 : sochin
+Player 2 : Computer
+Winner : sochin
+
+=== SCORE BOARD ===
+Player 1 Wins: 1
+Player 2 Wins: 0
+Draws: 0
